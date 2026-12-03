@@ -1,4 +1,4 @@
-# memprobe
+######memprobe
 
 A read-only probe of one 32-bit word of **physical memory**, through `/dev/mem`. It was written for the M.Tech TrustZone experiments on the **STM32MP257F-EV1** (Linux 6.1.82, OP-TEE 3.19, A35-TD flavor) to answer one question per address:
 
